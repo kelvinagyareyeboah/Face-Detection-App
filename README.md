@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/
+<img src="docs
 # 👁️ Face Detection App
 
 **Real-time face detection and counting from your webcam, in C++ with OpenCV.**
