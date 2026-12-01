@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="Face Detection A
+<img src="docs/banner.png" alt="Face Detection
 
 # 👁️ Face Detection App
 
